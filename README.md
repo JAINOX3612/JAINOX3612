@@ -66,6 +66,18 @@ I'm continuously learning and improving my skills to grow into Cloud Infrastruct
 - Docker, Terraform and Ansible
 - DevOps and Monitoring Tools
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JAINOX3612&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAINOX3612&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
+
+
 ## 🎯 My Goal
 
 To grow from Server Administration into Cloud Infrastructure Engineering and eventually specialize in DevOps / SRE.

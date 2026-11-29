@@ -15,6 +15,30 @@
 
 ---
 
+---
+
+## 🛠️ Technologies & Tools
+
+### Infrastructure & Server Operations
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-00599C?style=for-the-badge)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![SSL](https://img.shields.io/badge/SSL_TLS-2E8B57?style=for-the-badge)
+![PRTG](https://img.shields.io/badge/PRTG-00AEEF?style=for-the-badge)
+
+### Currently Learning
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+
+---
+
 ## 👨‍💻 About Me
 
 I'm Jainam, an IT Infrastructure and Server Administration professional interested in building, managing, securing, and monitoring server environments.

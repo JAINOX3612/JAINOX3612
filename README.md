@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="banner.png" alt="Jainam Barot - IT Infrastructure Banner" width="100%" />
+</p>
+
+---
+
 # Jainam Barot
 
 ### IT Infrastructure | Server Administration | Networking | Cloud & DevOps

@@ -87,3 +87,17 @@ To grow from Server Administration into Cloud Infrastructure Engineering and eve
 <p align="center">
   <i>Learning every day. Building practical skills. Growing one system at a time.</i>
 </p>
+
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/jainam-barot-8bb061317/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
+
+---
+

@@ -101,3 +101,9 @@ To grow from Server Administration into Cloud Infrastructure Engineering and eve
 
 ---
 
+<p align="center">
+  <a href="mailto:jainambarot63@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+  </a>
+</p>
+
